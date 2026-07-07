@@ -1,0 +1,27 @@
+{
+  "identifier" : "Vendmachine",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "vendmachine.pro.unlock",
+      "localizations" : [
+        {
+          "description" : "Monthly spend chart and per-venue breakdown",
+          "displayName" : "Vendmachine Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "vendmachine.pro.unlock",
+      "referenceName" : "Vendmachine Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {},
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

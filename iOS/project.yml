@@ -1,0 +1,68 @@
+name: Vendmachine
+options:
+  bundleIdPrefix: com.shimondeitel
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: W7Q885Q59C
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  Vendmachine:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Vendmachine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.arcadespend
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        DEVELOPMENT_TEAM: W7Q885Q59C
+    info:
+      path: Vendmachine/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+  VendmachineTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: VendmachineTests
+    dependencies:
+      - target: Vendmachine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.arcadespend.tests
+        DEVELOPMENT_TEAM: W7Q885Q59C
+  VendmachineUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: VendmachineUITests
+    dependencies:
+      - target: Vendmachine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.arcadespend.uitests
+        DEVELOPMENT_TEAM: W7Q885Q59C
+schemes:
+  Vendmachine:
+    build:
+      targets:
+        Vendmachine: all
+    test:
+      targets:
+        - VendmachineTests
+        - VendmachineUITests
+    run:
+      config: Debug
